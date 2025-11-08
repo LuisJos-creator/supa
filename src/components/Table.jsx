@@ -32,8 +32,8 @@ const Table = ({ datos = [] }) => {
                   <td>{item.nombre}</td>
                   <td>{item.abreviacion}</td>
                   <td>{item.prefijo_telf}</td>
-                  <td>{item.continente ?? '-'}</td>
-                  <td>{item.grupo ?? '-'}</td>
+                  <td>{item.continente.nombres}</td>
+                  <td>{item.grupo.numero}</td>
                 </tr>
               ))
             )}

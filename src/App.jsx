@@ -9,7 +9,7 @@ function App() {
 
   useEffect(() => {
     async function getTodos() {
-      const { data: todos } = await supabase.from('paises').select('nombre, abreviacion, prefijo_telf')
+      const { data: todos } = await supabase.from('paises').select(`nombre, abreviacion, prefijo_telf, continente(nombres), grupo(numero)`)
 
       if (todos && todos.length > 0) {
         setTodos(todos)
@@ -19,6 +19,7 @@ function App() {
     getTodos()
   }, [])
 
+  console.log(todos)
   return (
     <>
     <Navbar/>
